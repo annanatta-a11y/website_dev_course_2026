@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benjilo's website</title>
+  <style>
+    .responsive-container {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .column {
+      flex: 1;
+      padding: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .column {
+        flex: 100%;
+      }
+    }
+    </style>
+</head>
+<body>
+  <h1>welcome to my Website</h1>
+  <div class="responsive-container">
+    <div class="my morning routine include exercising, bathing, take the kids to school, eat breakfast, and study">column 1</div>
+    <div class="my hobbies include watching football matches, listening to music, and watching movies">column 2</div>
+  </div>
+</body>
+
+
+</html>
