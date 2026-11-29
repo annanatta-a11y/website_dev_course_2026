@@ -5,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Benjilo's website</title>
   <style>
+    .responsive-nav .nav-list {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+      padding: 0;
+
+    }
+    @media (max-width: 600px) {
+      .responsive-nav .nav-list {
+        display: none;
+      }
+      .responsive-nav .menu-toggle {
+        display: block;
+      }
+    }
     .responsive-container {
       display: flex;
       flex-wrap: wrap;
@@ -42,6 +57,14 @@
 </head>
 <body>
   <h1>welcome to my Website</h1>
+  <nav class="responsive-nav">
+    <button class="menu-toggle">Menu</button>
+    <ul class="nav-list">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
   <div class="responsive-container">
     <div class="column">
         my morning routine is to wake up at 5:30am, brush my teeth, take a bath, and have breakfast. I then go to school and attend my classes. After school, I come back home and do my homework. In the evening, I relax by watching TV or playing games. Finally, I go to bed at around 10:00pm.    
