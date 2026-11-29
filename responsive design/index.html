@@ -13,6 +13,10 @@
       flex: 1;
       padding: 10px;
     }
+    .responsive-image {
+      max-width: 100%;
+      height: auto;
+    }
 
     @media (max-width: 600px) {
       .column {
@@ -24,8 +28,13 @@
 <body>
   <h1>welcome to my Website</h1>
   <div class="responsive-container">
-    <div class="my morning routine include exercising, bathing, take the kids to school, eat breakfast, and study">column 1</div>
-    <div class="my hobbies include watching football matches, listening to music, and watching movies">column 2</div>
+    <div class="column">
+        my morning routine is to wake up at 5:30am, brush my teeth, take a bath, and have breakfast. I then go to school and attend my classes. After school, I come back home and do my homework. In the evening, I relax by watching TV or playing games. Finally, I go to bed at around 10:00pm.    
+    </div>
+    <div class="column">
+        my evening routine is to have dinner with my family, spend some time with them, and then prepare for the next day. I also like to read books or listen to music before going to bed.    
+    </div>
+    <img src="./IMG20230613090629.jpg" alt="Responsive Image" class="responsive-image">
   </div>
 </body>
 
