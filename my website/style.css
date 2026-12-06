@@ -3,3 +3,11 @@ body {
     font-family: Arial, sans-serif;
     padding: 30px;  
 }
+.hero-section {
+    text-align: right;
+    margin-bottom: 40px;
+    background-color: rgba(162, 122, 122, 0.982);
+    min-height: 33.33%;
+    padding: 30px;
+    box-sizing: border-box;
+}
