@@ -1,13 +1,21 @@
 body {
-    background-color: rgba(102, 166, 97, 0.982);
+    background-color: rgba(120, 103, 164, 0.982);
     font-family: Arial, sans-serif;
     padding: 30px;  
 }
 .hero-section {
     text-align: right;
     margin-bottom: 40px;
-    background-color: rgba(162, 122, 122, 0.982);
+    background-color: rgb(152, 64, 137);
     min-height: 33.33%;
     padding: 30px;
     box-sizing: border-box;
+    border-radius: 12px;
+}
+.profile-image {
+    width: 400px;
+    height: 500px;
+    border-radius: 16px;
+    object-fit: cover;
+    margin-bottom: 20px;
 }
